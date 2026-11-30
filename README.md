@@ -18,7 +18,7 @@ Computer Science student building a strong foundation in **Data Analytics**, **S
 * Open to **student internships**, **junior data/cloud roles**, and **remote contract work (UTC+2, UK/EU overlap)**
 
 ### Connect With Me
-* **LinkedIn:** [linkedin.com/in/eva-mateke](https://www.linkedin.com) 
+* **LinkedIn:** [https://www.linkedin.com/in/eva-mateke-9319b8452]
 * **Email:** matekeeva0@gmail.com
 
 <!--
